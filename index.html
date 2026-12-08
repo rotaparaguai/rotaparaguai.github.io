@@ -1,0 +1,1060 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Residência, residência fiscal, remessa de recursos e compra de imóvel no Paraguai. Guia informativo com a norma citada ao lado de cada afirmação, incluindo a saída fiscal do Brasil.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0E0F11">
+<link rel="canonical" href="https://rotaparaguai.github.io/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rota Paraguai">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Rota Paraguai">
+<meta property="og:description" content="Residência, residência fiscal, remessa de recursos e compra de imóvel no Paraguai. Guia informativo com a norma citada ao lado de cada afirmação, incluindo a saída fiscal do Brasil.">
+<meta property="og:url" content="https://rotaparaguai.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rota Paraguai">
+<meta name="twitter:description" content="Residência, residência fiscal, remessa de recursos e compra de imóvel no Paraguai. Guia informativo com a norma citada ao lado de cada afirmação, incluindo a saída fiscal do Brasil.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E0F11'/%3E%3Crect x='6' y='6' width='2' height='20' fill='%23C28358'/%3E%3Ctext x='12' y='22' font-family='Georgia,serif' font-size='15' fill='%23E4E6E9'%3ER%3C/text%3E%3C/svg%3E">
+
+<title>Rota Paraguai</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Archivo:wght@400;500;600&display=swap">
+
+<style>
+/* Layout: coluna editorial única sobre fundo carvão; filetes de cobre marcam as seções; o lockup do logotipo se repete como marcador tipográfico. */
+:root {
+  --ink: #0E0F11;
+  --panel: #17181A;
+  --card: #1E1F22;
+  --card-2: #212327;
+  --line: #2B2D31;
+  --line-soft: #232528;
+  --text: #E4E6E9;
+  --text-2: #AAADB2;
+  --text-3: #8A8E94;
+  --copper: #C28358;
+  --copper-deep: #9A6540;
+  --copper-wash: #1C1714;
+  --alert: #D08A4E;
+  --display: 'Cormorant Garamond', Garamond, 'Times New Roman', serif;
+  --body: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--text);
+  font-family: var(--body);
+  font-size: 16.5px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  z-index: 60;
+  background: var(--ink);
+}
+
+.wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+.narrow { max-width: 760px; }
+
+/* ---------- barra superior ---------- */
+
+.topbar {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 50;
+  background: rgba(14, 15, 17, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.topbar-in {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: 13px;
+}
+
+.mark {
+  display: flex;
+  align-items: stretch;
+  gap: 13px;
+  flex: 0 0 auto;
+  text-decoration: none;
+}
+
+.mark-rule { width: 2px; background: var(--copper); flex: 0 0 auto; }
+
+.mark-text { display: flex; flex-direction: column; justify-content: center; }
+
+.mark-a {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 21px;
+  line-height: 1;
+  color: var(--text);
+  letter-spacing: 0.22em;
+  text-indent: 0.22em;
+}
+
+.mark-b {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 8.4px;
+  line-height: 1;
+  color: var(--copper);
+  letter-spacing: 0.56em;
+  text-indent: 0.56em;
+  margin-top: 5px;
+}
+
+nav.links {
+  display: flex;
+  gap: 26px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  min-width: 0;
+}
+
+nav.links a {
+  color: var(--text-2);
+  text-decoration: none;
+  font-size: 12.3px;
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+  padding-block: 4px;
+  border-bottom: 1px solid transparent;
+  transition: color .18s, border-color .18s;
+}
+
+nav.links a:hover, nav.links a:focus-visible { color: var(--copper); border-bottom-color: var(--copper-deep); }
+
+@media (max-width: 880px) { nav.links { display: none; } }
+
+/* ---------- abertura ---------- */
+
+.hero { border-bottom: 1px solid var(--line-soft); }
+
+.hero-in { padding-block: clamp(56px, 11vw, 112px); }
+
+.eyebrow {
+  font-size: 11.6px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--copper);
+  margin: 0 0 30px 0;
+}
+
+h1 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(2.45rem, 6.6vw, 4.3rem);
+  line-height: 1.07;
+  letter-spacing: -0.012em;
+  margin: 0 0 30px 0;
+  max-width: 21ch;
+  text-wrap: balance;
+  color: #F2F3F5;
+}
+
+h1 em { font-style: italic; color: var(--copper); }
+
+.lede {
+  font-size: 1.2rem;
+  line-height: 1.68;
+  color: var(--text-2);
+  max-width: 60ch;
+  margin: 0 0 42px 0;
+}
+
+.cta-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--body);
+  font-size: 13.4px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 15px 27px;
+  border-radius: 2px;
+  transition: background .18s, border-color .18s, color .18s;
+}
+
+.btn-solid { background: var(--copper); color: #16100B; font-weight: 600; border: 1px solid var(--copper); }
+.btn-solid:hover, .btn-solid:focus-visible { background: #D1915F; border-color: #D1915F; }
+
+.btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
+.btn-ghost:hover, .btn-ghost:focus-visible { border-color: var(--copper-deep); color: var(--copper); }
+
+/* ---------- faixa de números ---------- */
+
+.stats { background: var(--panel); border-bottom: 1px solid var(--line-soft); }
+
+.stats-in { padding-block: 46px; }
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 34px 40px;
+}
+
+.stat { min-width: 0; }
+
+.stat-n {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(2.1rem, 4.4vw, 2.9rem);
+  line-height: 1;
+  color: var(--copper);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 11px;
+}
+
+.stat-l { font-size: 14.2px; line-height: 1.58; color: var(--text-2); }
+
+.stats-src { margin-top: 32px; font-size: 12.4px; color: var(--text-3); line-height: 1.6; }
+
+/* ---------- seções ---------- */
+
+section.band { border-bottom: 1px solid var(--line-soft); }
+
+.band-in { padding-block: clamp(58px, 9vw, 96px); }
+
+.sec-head { margin-bottom: 44px; }
+
+.sec-num {
+  font-family: var(--display);
+  font-size: 13.5px;
+  letter-spacing: 0.28em;
+  color: var(--copper-deep);
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(1.95rem, 4.3vw, 2.75rem);
+  line-height: 1.14;
+  letter-spacing: -0.008em;
+  margin: 0 0 18px 0;
+  max-width: 29ch;
+  text-wrap: balance;
+  color: #F0F1F3;
+}
+
+.sec-sub { font-size: 1.04rem; color: var(--text-2); max-width: 64ch; margin: 0; }
+
+h3 {
+  font-family: var(--body);
+  font-weight: 600;
+  font-size: 1.015rem;
+  letter-spacing: 0.005em;
+  line-height: 1.45;
+  margin: 0 0 12px 0;
+  color: #EEEFF1;
+}
+
+p { margin: 0 0 17px 0; max-width: 68ch; }
+p:last-child { margin-bottom: 0; }
+
+a.inline { color: var(--copper); text-decoration: none; border-bottom: 1px solid var(--copper-deep); }
+a.inline:hover, a.inline:focus-visible { color: #D5986B; }
+
+.cite {
+  display: block;
+  margin-top: 13px;
+  font-size: 12.8px;
+  line-height: 1.55;
+  color: var(--text-3);
+  font-style: italic;
+}
+
+/* ---------- cartões de erro ---------- */
+
+.errors { display: grid; gap: 1px; background: var(--line-soft); border: 1px solid var(--line-soft); }
+
+.err { background: var(--card); padding: 30px clamp(20px, 3.4vw, 34px); min-width: 0; }
+
+.err-tag {
+  font-size: 11.3px;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: var(--alert);
+  margin-bottom: 14px;
+}
+
+.err-claim {
+  font-family: var(--display);
+  font-size: 1.42rem;
+  line-height: 1.3;
+  color: #EFF0F2;
+  margin: 0 0 16px 0;
+  max-width: 44ch;
+}
+
+.err-body { font-size: 15.4px; color: var(--text-2); }
+.err-body p { margin-bottom: 13px; max-width: 70ch; }
+.err-body strong { color: var(--text); font-weight: 600; }
+
+/* ---------- percurso numerado ---------- */
+
+.steps { display: grid; gap: 0; }
+
+.step {
+  display: grid;
+  grid-template-columns: 62px 1fr;
+  gap: 0 26px;
+  padding-block: 28px;
+  border-top: 1px solid var(--line-soft);
+  min-width: 0;
+}
+
+.step:last-child { border-bottom: 1px solid var(--line-soft); }
+
+.step-n {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 2.05rem;
+  line-height: 1;
+  color: var(--copper-deep);
+  font-variant-numeric: tabular-nums;
+  padding-top: 2px;
+}
+
+.step-b { min-width: 0; }
+.step-b p { font-size: 15.5px; color: var(--text-2); margin-bottom: 0; }
+
+@media (max-width: 560px) {
+  .step { grid-template-columns: 1fr; gap: 10px; }
+  .step-n { font-size: 1.6rem; }
+}
+
+/* ---------- tabelas ---------- */
+
+.tbl-scroll { overflow-x: auto; border: 1px solid var(--line-soft); margin-bottom: 20px; }
+
+table { width: 100%; border-collapse: collapse; font-size: 14.6px; min-width: 580px; }
+
+caption { text-align: left; padding: 18px clamp(16px, 2.6vw, 24px); color: var(--text-3); font-size: 12.8px; border-bottom: 1px solid var(--line-soft); background: var(--panel); }
+
+th, td { text-align: left; padding: 15px clamp(14px, 2.4vw, 22px); border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+
+thead th {
+  background: var(--panel);
+  color: var(--text-3);
+  font-weight: 600;
+  font-size: 11.7px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+tbody tr:last-child td { border-bottom: none; }
+tbody td:first-child { color: var(--text); }
+td.num { font-variant-numeric: tabular-nums; color: var(--copper); }
+
+/* ---------- blocos de aviso ---------- */
+
+.note {
+  border-left: 2px solid var(--copper);
+  background: var(--copper-wash);
+  padding: 22px clamp(18px, 2.8vw, 28px);
+  margin: 26px 0;
+}
+
+.note-t {
+  font-size: 11.4px;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: var(--copper);
+  margin-bottom: 11px;
+}
+
+.note p { font-size: 15.2px; color: var(--text-2); margin-bottom: 11px; }
+.note p:last-child { margin-bottom: 0; }
+
+/* ---------- grade de dois ---------- */
+
+.duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1px; background: var(--line-soft); border: 1px solid var(--line-soft); }
+
+.duo > div { background: var(--card); padding: 28px clamp(20px, 3vw, 30px); min-width: 0; }
+
+.duo p { font-size: 15.2px; color: var(--text-2); }
+
+ul.plain { list-style: none; padding: 0; margin: 0; }
+
+ul.plain li {
+  position: relative;
+  padding-left: 19px;
+  margin-bottom: 11px;
+  font-size: 15.3px;
+  color: var(--text-2);
+  line-height: 1.65;
+}
+
+ul.plain li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 7px; height: 1px; background: var(--copper-deep); }
+
+ul.plain li:last-child { margin-bottom: 0; }
+
+ul.plain li strong { color: var(--text); font-weight: 600; }
+
+/* ---------- perguntas ---------- */
+
+.faq { border-top: 1px solid var(--line-soft); }
+
+details { border-bottom: 1px solid var(--line-soft); }
+
+summary {
+  cursor: pointer;
+  padding-block: 23px;
+  padding-right: 34px;
+  position: relative;
+  font-family: var(--display);
+  font-size: 1.3rem;
+  line-height: 1.35;
+  color: #EEEFF1;
+  list-style: none;
+}
+
+summary::-webkit-details-marker { display: none; }
+
+summary::after {
+  content: "+";
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--body);
+  font-size: 1.15rem;
+  color: var(--copper);
+  line-height: 1;
+}
+
+details[open] summary::after { content: "\2212"; }
+
+summary:hover, summary:focus-visible { color: var(--copper); }
+
+.faq-a { padding-bottom: 26px; }
+.faq-a p { font-size: 15.4px; color: var(--text-2); }
+
+/* ---------- fontes ---------- */
+
+.srcs { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 26px 36px; }
+
+.src { min-width: 0; }
+.src a { color: var(--text); text-decoration: none; font-size: 15.2px; font-weight: 500; border-bottom: 1px solid var(--line); display: inline-block; margin-bottom: 7px; }
+.src a:hover, .src a:focus-visible { color: var(--copper); border-bottom-color: var(--copper-deep); }
+.src span { display: block; font-size: 13.4px; color: var(--text-3); line-height: 1.55; }
+
+/* ---------- contato ---------- */
+
+.contact { background: var(--panel); }
+
+.contact-in { padding-block: clamp(58px, 9vw, 92px); }
+
+.phone {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(2rem, 5.6vw, 3.1rem);
+  line-height: 1.1;
+  color: var(--copper);
+  font-variant-numeric: tabular-nums;
+  margin: 0 0 10px 0;
+  user-select: all;
+  -webkit-user-select: all;
+}
+
+.phone-l { font-size: 12.6px; letter-spacing: 0.17em; text-transform: uppercase; color: var(--text-3); margin-bottom: 30px; }
+
+/* ---------- rodapé ---------- */
+
+footer { background: var(--ink); border-top: 1px solid var(--line-soft); }
+
+.foot-in { padding-block: 48px; }
+
+.foot-top { display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-start; margin-bottom: 38px; }
+
+.disclaimer { max-width: 62ch; font-size: 13.2px; line-height: 1.68; color: var(--text-3); }
+.disclaimer p { margin-bottom: 12px; max-width: none; }
+.disclaimer p:last-child { margin-bottom: 0; }
+
+.foot-bot { border-top: 1px solid var(--line-soft); padding-top: 24px; font-size: 12.3px; color: var(--text-3); display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+
+:focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+
+<style>
+:root {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="mark" href="#top" aria-label="Rota Paraguai, início">
+      <div class="mark-rule" aria-hidden="true"></div>
+      <div class="mark-text">
+        <div class="mark-a">ROTA</div>
+        <div class="mark-b">PARAGUAI</div>
+      </div>
+    </a>
+    <nav class="links" aria-label="Seções">
+      <a href="#erros">Erros comuns</a>
+      <a href="#percurso">Percurso</a>
+      <a href="#residencia">Residência</a>
+      <a href="#fiscal">Saída fiscal</a>
+      <a href="#dinheiro">Remessa</a>
+      <a href="#imovel">Imóvel</a>
+      <a href="#perguntas">Perguntas</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <p class="eyebrow">Residência · Residência fiscal · Investimento</p>
+      <h1>Morar e investir no Paraguai, <em>sem as surpresas</em> que ninguém conta antes.</h1>
+      <p class="lede">A migração para o Paraguai ficou simples de começar e continuou difícil de fazer certo. Quatro pontos determinam o custo real e quase nunca aparecem nos guias que circulam. São eles a residência fiscal, a saída fiscal do Brasil, o enquadramento da remessa e o registro do imóvel. Estão todos tratados aqui, com a norma ao lado de cada afirmação.</p>
+      <div class="cta-row">
+        <a class="btn btn-solid" href="https://wa.me/5544998753258" target="_blank" rel="noopener">Falar sobre o seu caso</a>
+        <a class="btn btn-ghost" href="#erros">Começar pelos erros comuns</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="wrap stats-in">
+      <div class="stats-grid">
+        <div class="stat">
+          <div class="stat-n">49.538</div>
+          <div class="stat-l">pedidos de residência protocolados entre janeiro e setembro de 2026, sendo 39.916 temporárias e 9.622 permanentes</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">46.879</div>
+          <div class="stat-l">residências concedidas no mesmo período, contra 40.600 em todo o ano de 2025</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">9 meses</div>
+          <div class="stat-l">bastaram para 2026 superar o total de pedidos de todo o ano de 2025, que foi de 47.687</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">maior grupo</div>
+          <div class="stat-l">os brasileiros são a nacionalidade que mais solicita residência no Paraguai</div>
+        </div>
+      </div>
+      <p class="stats-src">Dirección General de Migraciones, informe de 29 de outubro de 2026, período de janeiro a setembro de 2026. A própria Dirección classificou o volume como sem precedentes e ampliou o horário de trabalho dos funcionários para absorver a demanda.</p>
+    </div>
+  </section>
+
+  <section class="band" id="erros">
+    <div class="wrap band-in">
+      <div class="sec-head">
+        <div class="sec-num">I</div>
+        <h2>Cinco afirmações erradas que circulam como verdade</h2>
+        <p class="sec-sub">Cada uma delas aparece em sítios de grande audiência sobre migração para o Paraguai. Cada uma delas custa dinheiro, tempo ou patrimônio para quem acredita.</p>
+      </div>
+
+      <div class="errors">
+
+        <article class="err">
+          <div class="err-tag">Afirmação incorreta</div>
+          <p class="err-claim">“Com a cédula paraguaia você já tem residência fiscal no Paraguai.”</p>
+          <div class="err-body">
+            <p>São dois registros distintos, em dois órgãos distintos. A residência migratória é concedida pela Dirección General de Migraciones e materializada na cédula de identidad emitida pela Policía Nacional. A residência fiscal é atestada pela Dirección Nacional de Ingresos Tributarios, por meio do <strong>Certificado de Residencia Fiscal</strong>, que é documento próprio e precisa ser requerido.</p>
+            <p>Para o contribuinte inscrito, o certificado exige Registro Único de Contribuyentes ativo, situação tributária regular e cédula. Para a pessoa física, exige ainda a <strong>Constancia de Movimiento Migratorio</strong> do período solicitado. O certificado tem validade de um ano.</p>
+            <p>Quem tem cédula e nunca pediu o certificado não consegue demonstrar residência fiscal paraguaia a nenhuma autoridade, nem à brasileira.</p>
+            <span class="cite">Resolución General 65/2020, artigos 1º, 3º e 6º. Lei 6.984/2022, artigo 62, quanto à emissão da cédula a residentes temporários e permanentes.</span>
+          </div>
+        </article>
+
+        <article class="err">
+          <div class="err-tag">Afirmação incorreta</div>
+          <p class="err-claim">“Basta permanecer 120 dias por ano no Paraguai para ser residente fiscal.”</p>
+          <div class="err-body">
+            <p>O que a norma que disciplina o Certificado de Residencia Fiscal exige é documentação: inscrição ativa, regularidade tributária, cédula e, para a pessoa física, a constancia de movimento migratório do período requerido. <strong>Entre os requisitos que ela enumera não figura número mínimo de dias de permanência.</strong></p>
+            <p>O número de 120 dias é repetido com frequência, mas sem indicação do dispositivo que o estabeleça. Antes de organizar o calendário de permanência por qualquer número que circule, exija a identificação da norma que o preveja.</p>
+            <p>Isso não torna a permanência irrelevante, e por um caminho que costuma passar despercebido: a constancia de movimento migratório é documento que o próprio certificado exige, e nela consta o histórico de entradas e saídas. A permanência é apurada, apenas não por um limiar de 120 dias.</p>
+            <span class="cite">Resolución General 65/2020, artigo 3º, quanto aos requisitos documentais exigidos para a emissão do certificado.</span>
+          </div>
+        </article>
+
+        <article class="err">
+          <div class="err-tag">Afirmação desatualizada</div>
+          <p class="err-claim">“Pela regra do Mercosul não é preciso comprovar renda nem solvência.”</p>
+          <div class="err-body">
+            <p>Isso deixou de ser verdade. A Resolución 407/2026 da Dirección General de Migraciones, aplicável aos pedidos protocolados a partir de 6 de julho de 2026, passou a exigir a <strong>comprovação de solvência econômica também na via Mercosul</strong>, como requisito autônomo.</p>
+            <p>A resolução admite doze categorias distintas de comprovação e <strong>não fixa valor mínimo</strong>, o que é uma flexibilidade real. Para o trabalhador independente, por exemplo, admite-se Constancia de Persona Física somada a constancia de cumprimento tributário e às declarações de Imposto al Valor Agregado dos três meses anteriores, ou à declaração de Imposto a la Renta Personal do último exercício.</p>
+            <p>Quem montou a documentação a partir de guia escrito antes de julho de 2026 vai ao protocolo com a pasta incompleta.</p>
+            <span class="cite">Resolución 407/2026 da Dirección General de Migraciones, de 28 de maio de 2026, aplicável aos pedidos protocolados a partir de 6 de julho de 2026.</span>
+          </div>
+        </article>
+
+        <article class="err">
+          <div class="err-tag">O erro mais caro</div>
+          <p class="err-claim">“Mudei para o Paraguai, então não sou mais residente fiscal no Brasil.”</p>
+          <div class="err-body">
+            <p>Mudar de país não encerra a residência fiscal brasileira. Ela se encerra por ato formal, e <strong>enquanto esse ato não é praticado a pessoa continua residente fiscal no Brasil e tributada sobre a renda mundial</strong>, inclusive sobre o que ganha no Paraguai.</p>
+            <p>São dois atos, com prazos próprios: a <strong>Comunicação de Saída Definitiva do País</strong>, que deve ser apresentada até o último dia do mês de fevereiro do ano seguinte ao da saída, e a <strong>Declaração de Saída Definitiva do País</strong>, relativa ao período em que ainda houve residência.</p>
+            <p>O efeito prático de omitir isso é duplo. De um lado, a renda paraguaia permanece alcançada pela tributação brasileira. De outro, não existe tratado entre Brasil e Paraguai para evitar a dupla tributação da renda, de modo que não há o alívio que se pressupõe existir. O atraso na entrega sujeita ainda a multa própria.</p>
+            <span class="cite">Instrução Normativa SRF 208/2002, artigos 2º, 3º, 9º, 11, 11-A e 13. Lei 12.249/2010, artigo 27, quanto aos parâmetros de transferência de domicílio.</span>
+          </div>
+        </article>
+
+        <article class="err">
+          <div class="err-tag">Afirmação incorreta</div>
+          <p class="err-claim">“Assinada a escritura no escribano, o imóvel é seu.”</p>
+          <div class="err-body">
+            <p>No Paraguai o que define a prioridade entre adquirentes é a <strong>data e a hora da apresentação do título no registro</strong>, não a data da escritura. Escritura assinada e não apresentada ao registro não protege contra uma segunda venda do mesmo imóvel que chegue primeiro ao registro.</p>
+            <p>O intervalo entre a assinatura e o registro é justamente o período de exposição, e ele não é curto. A lei do Registro Único Nacional fixa prazos de quinze dias úteis para certidões e trinta dias úteis para inscrições; na prática as certidões têm levado mais que isso. Enquanto esse prazo corre, o imóvel está comprado e não está registrado.</p>
+            <p>Some-se que o regulamento técnico do registro foi integralmente substituído por Acordada da Corte Suprema de Justicia com vigência a partir de 14 de janeiro de 2026, o que significa que procedimentos descritos em material anterior a essa data podem já não corresponder ao que o registro exige hoje.</p>
+            <span class="cite">Código Civil paraguaio, artigo 1.972. Lei 7.424/2025, artigos 77 e 80. Acordada 1823/2025 da Corte Suprema de Justicia, com vigência a partir de 14 de janeiro de 2026.</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="percurso">
+    <div class="wrap band-in">
+      <div class="sec-head">
+        <div class="sec-num">II</div>
+        <h2>O percurso, na ordem em que ele realmente acontece</h2>
+        <p class="sec-sub">A sequência importa. Etapas trocadas de lugar geram retrabalho, e algumas geram custo irreversível. Esta é a ordem lógica imposta pelas próprias normas.</p>
+      </div>
+
+      <div class="steps">
+
+        <div class="step">
+          <div class="step-n">01</div>
+          <div class="step-b">
+            <h3>Residência temporária</h3>
+            <p>Concedida por até dois anos e, hoje, pressuposto necessário da permanente. O pedido reúne documentação pessoal apostilada, antecedentes criminais, exame médico e a comprovação de solvência econômica, esta última exigida também na via Mercosul desde julho de 2026.</p>
+            <span class="cite">Lei 6.984/2022, artigo 46. Resolución 407/2026 da Dirección General de Migraciones.</span>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-n">02</div>
+          <div class="step-b">
+            <h3>Cédula de identidad</h3>
+            <p>Emitida pela Policía Nacional. A lei determina a emissão tanto ao residente temporário quanto ao permanente, o que resolve uma dúvida frequente. A cédula é o documento que viabiliza praticamente tudo o que vem depois, inclusive a inscrição tributária.</p>
+            <span class="cite">Lei 6.984/2022, artigo 62.</span>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-n">03</div>
+          <div class="step-b">
+            <h3>Registro Único de Contribuyentes</h3>
+            <p>A inscrição tributária paraguaia. Para a pessoa física estrangeira, o identificador no registro é o próprio número da cédula, e a inscrição pressupõe radicação temporária ou permanente. Definir aqui o regime aplicável é decisão de consequência, não formalidade.</p>
+            <span class="cite">Resolución General 133/2023.</span>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-n">04</div>
+          <div class="step-b">
+            <h3>Doze meses de residência temporária</h3>
+            <p>Período em que a estrutura começa a operar e em que se constrói a prova documental que a permanente vai exigir. É também o período em que as ausências do país passam a ter relevância jurídica: para o residente temporário, a ausência prolongada tem consequência própria.</p>
+            <span class="cite">Lei 6.984/2022, artigos 54 e 55, numeral 2.</span>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-n">05</div>
+          <div class="step-b">
+            <h3>Conversão em residência permanente</h3>
+            <p>Novo conjunto documental, com antecedentes brasileiros e paraguaios, demonstração de vínculo com o país, declaração de meios de vida e novo exame médico. A permanente tem vigência indefinida e regime de ausências mais tolerante, mas não é imune: documentação inautêntica autoriza o cancelamento em qualquer tempo, independentemente da antiguidade da residência.</p>
+            <span class="cite">Lei 6.984/2022, artigos 52, 54 e 55, numerais 1 e 2.</span>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-n">06</div>
+          <div class="step-b">
+            <h3>Certificado de Residencia Fiscal</h3>
+            <p>Etapa autônoma e que não decorre automaticamente das anteriores. É o documento que atesta a residência fiscal paraguaia, tem validade de um ano e é emitido com referência a período já transcorrido. Sem ele não há como demonstrar residência fiscal paraguaia a nenhuma autoridade.</p>
+            <span class="cite">Resolución General 65/2020, artigos 1º, 3º e 6º.</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="note">
+        <div class="note-t">Sobre prazos divulgados</div>
+        <p>Muitos guias publicam estimativas fixas de prazo, do tipo trinta a sessenta dias para a temporária. Trate esses números com reserva. A própria Dirección General de Migraciones qualificou o volume de 2026 como sem precedentes e ampliou o horário de trabalho dos funcionários para absorver a demanda. Em cenário de recorde histórico de pedidos, prazo divulgado em material antigo não é prazo praticado.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="residencia">
+    <div class="wrap band-in">
+      <div class="sec-head">
+        <div class="sec-num">III</div>
+        <h2>Temporária e permanente, lado a lado</h2>
+        <p class="sec-sub">A diferença não está apenas na duração. Está no regime de ausências, nas hipóteses de cancelamento e no que cada uma permite fazer dentro de uma sociedade paraguaia.</p>
+      </div>
+
+      <div class="tbl-scroll">
+        <table>
+          <caption>Comparação conforme a Lei 6.984/2022 e a Resolución 407/2026 da Dirección General de Migraciones.</caption>
+          <thead>
+            <tr><th scope="col">Aspecto</th><th scope="col">Residência temporária</th><th scope="col">Residência permanente</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Vigência</td><td>Até dois anos</td><td>Indefinida</td></tr>
+            <tr><td>Pressuposto</td><td>Documentação própria e comprovação de solvência</td><td>Residência temporária anterior</td></tr>
+            <tr><td>Cédula de identidad</td><td>Sim, por determinação legal</td><td>Sim, por determinação legal</td></tr>
+            <tr><td>Ausência do país</td><td>Prazo próprio, mais restrito</td><td>Prazo próprio, mais tolerante</td></tr>
+            <tr><td>Cancelamento por documentação inautêntica</td><td>Cabível</td><td>Cabível em qualquer tempo, independentemente da antiguidade</td></tr>
+            <tr><td>Órgão de administração de sociedade</td><td>Restrições relevantes ao estrangeiro sem radicação permanente</td><td>Admitida</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note">
+        <div class="note-t">Ponto que decide a estrutura societária</div>
+        <p>Quem pretende constituir sociedade no Paraguai precisa considerar isto antes de escolher o tipo societário: a orientação do sistema unificado de abertura de empresas é a de que o estrangeiro sem carnê de radicação <strong>permanente</strong> não integre o órgão de administração, o que alcança presidente, vice, diretor, representante legal titular e suplente e síndico. Do representante legal se exige nacionalidade paraguaia ou cédula.</p>
+        <p>A consequência prática é direta: ou a estrutura prevê um administrador habilitado desde o primeiro dia, com os poderes bancários delimitados em estatuto, ou se adota formato que dispense órgão de administração — cada caminho com efeitos próprios sobre responsabilidade patrimonial. Essa é decisão a tomar antes de constituir, não depois.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="fiscal">
+    <div class="wrap band-in">
+      <div class="sec-head">
+        <div class="sec-num">IV</div>
+        <h2>A saída fiscal do Brasil é o capítulo que falta nos outros guias</h2>
+        <p class="sec-sub">É também onde se concentra o maior risco financeiro de toda a operação. Não por complexidade técnica, mas porque quase ninguém avisa que existe.</p>
+      </div>
+
+      <div class="duo">
+        <div>
+          <h3>Os dois atos e seus prazos</h3>
+          <ul class="plain">
+            <li><strong>Comunicação de Saída Definitiva do País</strong> — até o último dia do mês de fevereiro do ano seguinte ao da saída.</li>
+            <li><strong>Declaração de Saída Definitiva do País</strong> — relativa ao período em que ainda houve residência fiscal no Brasil.</li>
+            <li>O atraso sujeita a multa própria, calculada por mês de atraso, com piso e teto previstos em norma.</li>
+          </ul>
+          <span class="cite">Instrução Normativa SRF 208/2002, artigos 9º, 11, 11-A e 13.</span>
+        </div>
+        <div>
+          <h3>O que acontece enquanto não se faz</h3>
+          <ul class="plain">
+            <li>A pessoa permanece residente fiscal no Brasil e é tributada sobre a <strong>renda mundial</strong>.</li>
+            <li>A renda paraguaia continua alcançada pela tributação brasileira.</li>
+            <li><strong>Não há tratado entre Brasil e Paraguai</strong> para evitar a dupla tributação da renda, de modo que o alívio que se pressupõe não existe.</li>
+            <li>Participações societárias no exterior podem atrair regime próprio de tributação anual.</li>
+          </ul>
+          <span class="cite">Lei 14.754/2023, artigo 5º e parágrafos, quanto à tributação de entidades controladas no exterior.</span>
+        </div>
+      </div>
+
+      <div class="note">
+        <div class="note-t">O intervalo entre uma coisa e outra</div>
+        <p>Existe uma janela que raramente é planejada: a pessoa já comunicou a saída do Brasil e ainda não obteve o Certificado de Residencia Fiscal paraguaio, que é emitido com referência a período já transcorrido. Nesse intervalo ela não dispõe de certificado de residência fiscal de nenhum dos dois países, e isso tem efeito concreto sobre a tributação na fonte dos pagamentos que receber.</p>
+        <p>A janela é administrável, mas precisa ser desenhada antes, com atenção ao enquadramento dos pagamentos recebidos durante o período. Quem descobre a janela depois de abri-la tem menos opções.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="dinheiro">
+    <div class="wrap band-in">
+      <div class="sec-head">
+        <div class="sec-num">V</div>
+        <h2>Levar o dinheiro: o enquadramento vale mais que a cotação</h2>
+        <p class="sec-sub">A diferença entre duas classificações possíveis da mesma remessa pode superar com folga qualquer ganho de câmbio negociado com a instituição financeira.</p>
+      </div>
+
+      <div class="tbl-scroll">
+        <table>
+          <caption>Alíquotas do Imposto sobre Operações Financeiras nas operações de câmbio, conforme o Decreto 6.306/2007, artigo 15-B, na redação dada pelo Decreto 12.499/2025.</caption>
+          <thead>
+            <tr><th scope="col">Natureza da operação</th><th scope="col">Alíquota</th><th scope="col">Dispositivo</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Colocação de disponibilidade de residente no País, ou de cônjuge, companheiro ou parente consanguíneo ou afim</td><td class="num">3,50%</td><td>Inciso XXI</td></tr>
+            <tr><td>Colocação de disponibilidade de residente no País com finalidade de investimento</td><td class="num">1,10%</td><td>Inciso XXI-A</td></tr>
+            <tr><td>Demais operações de saída de recursos, sem previsão específica</td><td class="num">3,50%</td><td>Inciso XXIV</td></tr>
+            <tr><td>Demais operações de ingresso de recursos</td><td class="num">0,38%</td><td>Inciso XXV</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>A leitura dessa tabela revela o ponto que importa: <strong>não há inciso específico para investimento brasileiro direto no exterior nem para integralização de capital em sociedade estrangeira</strong>. Daí decorre que a operação é classificada por aproximação, e a distância entre a alíquota de 1,10 por cento e a de 3,50 por cento é inteiramente determinada por essa classificação. Sobre uma remessa de duzentos mil reais, a diferença entre as duas leituras supera quatro mil e oitocentos reais em uma única operação.</p>
+
+      <p>Há ainda um detalhe de técnica legislativa com efeito prático: a norma prevê que a Receita Federal poderá regulamentar a hipótese de alíquota reduzida, e essa faculdade não foi exercida. Opera-se, portanto, sobre texto sem regulamentação complementar, o que recomenda documentar o enquadramento adotado no momento da operação, e não depois.</p>
+
+      <div class="note">
+        <div class="note-t">Antes de concentrar saldo em banco paraguaio</div>
+        <p>O Fondo de Garantía de Depósitos paraguaio cobre, por depositante e por instituição, o equivalente a <strong>setenta e cinco salários mínimos</strong>. Com o salário mínimo fixado em Guaraníes 3.044.000, isso corresponde a aproximadamente Guaraníes 228.300.000.</p>
+        <p>O tema deixou de ser teórico. Em novembro de 2026 o Banco Central del Paraguay resolveu a intervenção de um dos cinco maiores bancos privados do país, com participação relevante nos depósitos do sistema e milhões de clientes, por insuficiência patrimonial. O teto de garantia cobre a maioria dos depositantes pela contagem de cabeças, e não pelo volume de recursos.</p>
+        <p>A conclusão operacional é simples e vale repetir: manter o recurso no Brasil e remeter por desembolso, à medida da necessidade, costuma ser melhor que antecipar a transferência e concentrar saldo acima do teto de garantia em uma única instituição.</p>
+        <span class="cite">Decreto 6.225/2026, quanto ao salário mínimo vigente. Lei 2.334/2003, quanto ao Fondo de Garantía de Depósitos.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="imovel">
+    <div class="wrap band-in">
+      <div class="sec-head">
+        <div class="sec-num">VI</div>
+        <h2>Comprar imóvel: três verificações que antecedem o preço</h2>
+        <p class="sec-sub">Negociar bem um imóvel que não pode ser transmitido ao estrangeiro, ou cuja cadeia de títulos não se sustenta, é negociar bem um problema.</p>
+      </div>
+
+      <div class="duo">
+        <div>
+          <h3>Faixa de fronteira</h3>
+          <p>A legislação paraguaia restringe a titularidade de <strong>imóvel rural</strong> situado na faixa de cinquenta quilômetros da fronteira por nacionais de países limítrofes, categoria que alcança o brasileiro. A restrição é de aplicação técnica: o escribano não pode lavrar o ato, exige-se certidão catastral específica e a norma comina nulidade e multa.</p>
+          <p>Dois pontos costumam ser mal lidos. A restrição é dirigida ao imóvel rural, e a verificação da distância é documental, não impressionista.</p>
+          <span class="cite">Lei 2.532/2005, artigos 5º, 7º e 8º.</span>
+        </div>
+        <div>
+          <h3>Terra de origem agrária</h3>
+          <p>Imóvel que tenha sido adjudicado no âmbito do Estatuto Agrario carrega restrições que não aparecem no preço nem no anúncio. A adjudicação é feita exclusivamente a paraguaios, o lote adjudicado é inalienável e inembargável, e <strong>as restrições só cessam dez anos após a adjudicação e o pagamento integral</strong>. Há ainda hipótese de reversão por falta de uso produtivo.</p>
+          <p>Verificar a origem do título é etapa anterior à negociação do preço, não posterior.</p>
+          <span class="cite">Lei 1.863/2002, artigos 45, 58, 90 e 93.</span>
+        </div>
+        <div>
+          <h3>Estudo de títulos e o intervalo de registro</h3>
+          <p>O sistema paraguaio não confere ao registro a mesma fé pública do sistema brasileiro, o que desloca o peso da diligência para o <strong>estudo da cadeia de títulos</strong> anterior à escritura. E como a prioridade se define pela apresentação ao registro, o intervalo entre assinar e registrar é o período de exposição real do comprador.</p>
+          <p>Ao estudo de títulos se soma a verificação da matrícula do escribano, que é consultável em registro público de auxiliares da justiça mantido pela Corte Suprema de Justicia.</p>
+          <span class="cite">Código Civil paraguaio, artigos 1.972, 696, 779 e 759, alínea “d”. Lei 7.424/2025, artigos 77 e 80.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="impostos">
+    <div class="wrap band-in">
+      <div class="sec-head">
+        <div class="sec-num">VII</div>
+        <h2>Tributação paraguaia, em números</h2>
+        <p class="sec-sub">A carga nominal é a parte fácil de comparar. O que decide o resultado é o regime escolhido, a forma de destinação do lucro e o momento em que ele se considera distribuído.</p>
+      </div>
+
+      <div class="tbl-scroll">
+        <table>
+          <caption>Principais tributos paraguaios sobre renda e consumo, conforme a Lei 6.380/2019.</caption>
+          <thead>
+            <tr><th scope="col">Tributo</th><th scope="col">Alíquota</th><th scope="col">Observação</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Imposto a la Renta Empresarial</td><td class="num">10%</td><td>Regime geral das pessoas jurídicas</td></tr>
+            <tr><td>Imposto a la Renta Empresarial, regime simples</td><td class="num">3%</td><td>Carga efetiva, por presunção de trinta por cento da receita bruta e alíquota de dez por cento. Restrito à empresa unipessoal, com teto de receita e vedações próprias</td></tr>
+            <tr><td>Imposto a la Renta Personal</td><td class="num">8% a 10%</td><td>Incide a partir de patamar anual de receita bruta</td></tr>
+            <tr><td>Imposto al Valor Agregado</td><td class="num">10% / 5%</td><td>Alíquota geral e alíquota reduzida para determinados bens e serviços</td></tr>
+            <tr><td>Imposto sobre dividendos e utilidades, residente</td><td class="num">8%</td><td>Sobre a distribuição ao sócio residente</td></tr>
+            <tr><td>Imposto sobre a renda do não residente</td><td class="num">15%</td><td>Pagamento único e definitivo</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note">
+        <div class="note-t">A armadilha da distribuição presumida</div>
+        <p>A lei paraguaia presume distribuído o lucro em hipóteses que não dependem de ato formal de distribuição. Entre elas, empréstimos ao sócio, insuficiência de caixa acima de determinado percentual e uso pessoal de bens ou retirada sem contraprestação, o que alcança despesas familiares pagas pela sociedade.</p>
+        <p>Há mais, e é o ponto que mais produz prejuízo: <strong>se o estatuto não fixa prazo para a destinação do resultado, o lucro se considera distribuído a partir do quarto mês seguinte ao encerramento do exercício</strong>, com a incidência correspondente. A consequência é uma instrução de redação, não uma recomendação genérica: o estatuto precisa dispor expressamente sobre a destinação do resultado.</p>
+        <span class="cite">Lei 6.380/2019, artigos 40 e 44.</span>
+      </div>
+
+      <p>Quanto ao enquadramento do Paraguai pela legislação brasileira, registre-se o que é verificável: o Paraguai <strong>não consta</strong> das listas de jurisdição de tributação favorecida nem de regime fiscal privilegiado da Instrução Normativa 1.037/2010, cuja última atualização não o incluiu. Por outro lado, a alíquota de dez por cento do Imposto a la Renta Empresarial situa-se abaixo do patamar que a legislação brasileira utiliza como referência em dispositivos correlatos. Essa tensão é real e deve ser avaliada caso a caso, com a norma na mão, e não resolvida por afirmação categórica em qualquer sentido.</p>
+    </div>
+  </section>
+
+  <section class="band" id="perguntas">
+    <div class="wrap narrow band-in">
+      <div class="sec-head">
+        <div class="sec-num">VIII</div>
+        <h2>Perguntas que aparecem em toda primeira conversa</h2>
+      </div>
+
+      <div class="faq">
+
+        <details>
+          <summary>Preciso morar no Paraguai para converter a temporária em permanente?</summary>
+          <div class="faq-a">
+            <p>A pergunta correta não é quantos dias, e sim qual o regime de ausências. A lei trata a ausência do país de forma distinta para o residente temporário e para o permanente, com prazo próprio para cada situação, e a residência temporária é o pressuposto da permanente. Para quem mantém atividade no Brasil e precisa estar presente aqui com frequência, o ponto crítico é organizar as entradas e saídas de modo compatível com esse regime, porque a constancia de movimento migratório é documento que o próprio sistema exige e que registra o histórico. É análise a fazer sobre o calendário concreto da pessoa, antes de protocolar.</p>
+            <span class="cite">Lei 6.984/2022, artigos 46, 52, 54 e 55.</span>
+          </div>
+        </details>
+
+        <details>
+          <summary>Consigo abrir conta em banco paraguaio sem cédula?</summary>
+          <div class="faq-a">
+            <p>A abertura de conta é decisão da instituição financeira, submetida à sua própria política de conhecimento do cliente, e as exigências variam entre bancos e mudam com o tempo. O que é estrutural, e não depende de política interna, é que a inscrição no Registro Único de Contribuyentes pressupõe radicação temporária ou permanente, e que o identificador da pessoa física estrangeira no registro é o número da cédula. Na prática, a cédula organiza o acesso ao sistema financeiro paraguaio, e tentar contornar essa ordem costuma custar mais tempo do que cumpri-la.</p>
+            <span class="cite">Resolución General 133/2023.</span>
+          </div>
+        </details>
+
+        <details>
+          <summary>Dá para construir e vender imóvel no Paraguai apenas com o Registro Único de Contribuyentes, sem constituir sociedade?</summary>
+          <div class="faq-a">
+            <p>Existe formato que dispensa órgão de administração e, com ele, resolve de uma vez o problema do administrador habilitado e da assinatura bancária. A contrapartida é relevante: a responsabilidade patrimonial é ilimitada. Essa troca é adequada para algumas atividades e inadequada para outras. Atividade de construção e venda de unidades, que concentra risco de obra, de vício construtivo e de responsabilidade perante adquirentes, pede avaliação cuidadosa antes de adotar formato sem limitação de responsabilidade.</p>
+            <span class="cite">Lei 6.380/2019, artigo 26, quanto ao regime simples e suas vedações.</span>
+          </div>
+        </details>
+
+        <details>
+          <summary>Comprei um carro no Paraguai. Posso circular com ele no Brasil?</summary>
+          <div class="faq-a">
+            <p>Há duas questões encadeadas e é comum tratar só a primeira. O registro municipal paraguaio do veículo exige, pela regulamentação local, vínculo de residência ou atividade econômica principal no município, além de cédula. A circulação no Brasil é questão distinta, regida pelo regime de admissão temporária, que tem por destinatário o viajante <strong>não residente</strong>. Quem é considerado residente fiscal no Brasil não se enquadra nesse regime. Há ainda a vedação brasileira à importação de veículo usado, que fecha a alternativa de nacionalizar. É tema em que a resposta depende diretamente da situação de residência da pessoa, e por isso não admite resposta genérica.</p>
+            <span class="cite">Instrução Normativa RFB 1.600/2015, artigo 5º, incisos VI e VII. Ordenanza 479/10 de Asunción, artigos 33 e 38.</span>
+          </div>
+        </details>
+
+        <details>
+          <summary>Faz sentido abrir conta nos Estados Unidos e depois levar o dinheiro ao Paraguai?</summary>
+          <div class="faq-a">
+            <p>A atratividade aparente está na alíquota de câmbio, e ela existe. Mas a comparação completa precisa incluir pelo menos três elementos que normalmente ficam de fora: o tratamento da variação cambial do saldo mantido no exterior, que depende da natureza do depósito; a incidência na etapa seguinte, quando o recurso sai dos Estados Unidos para o Paraguai; e, para quem mantém ativos norte-americanos, a existência de imposto sucessório federal aplicável ao não residente, com faixa de isenção bastante estreita e sem tratado com o Brasil nessa matéria. O resultado da comparação muda conforme o valor, o prazo de permanência do recurso e o tipo de ativo em que ele é mantido. É cálculo a fazer com números, não por intuição.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Quero comprar dólar para proteger uma reserva em reais. Isso cria problema com a Receita Federal?</summary>
+          <div class="faq-a">
+            <p>Operar câmbio por instituição autorizada é lícito e não é, em si, fato gerador de problema. O que exige atenção é o tratamento posterior: a natureza do depósito mantido no exterior determina se a variação cambial é ou não alcançada pela tributação, e a alienação de moeda estrangeira tem regra própria de apuração de ganho, em que a variação cambial integra o cálculo. Há ainda obrigações declaratórias que surgem a partir de determinados patamares de valor. Em outras palavras: a operação é simples e o enquadramento é que precisa ser definido antes, não na declaração.</p>
+            <span class="cite">Instrução Normativa RFB 2.180/2024, artigos 3º e 35.</span>
+          </div>
+        </details>
+
+        <details>
+          <summary>Sou aposentado. A tributação brasileira muda se eu passar a residir no exterior?</summary>
+          <div class="faq-a">
+            <p>Houve alteração relevante nesse ponto, e ela é favorável ao aposentado. O Supremo Tribunal Federal firmou tese no sentido de que não é constitucional submeter aposentadoria e pensão pagas a residente no exterior à retenção na fonte pela alíquota única mais gravosa, aplicando-se, em lugar dela, a tabela progressiva. A tese alcança aposentadoria e pensão, e <strong>não</strong> se estende a rendimentos do trabalho nem à prestação de serviços, que seguem com disciplina própria. Essa distinção é exatamente onde se erra ao aplicar a decisão.</p>
+            <span class="cite">Supremo Tribunal Federal, Tema 1174, julgado em sessão virtual encerrada em 18 de outubro de 2024.</span>
+          </div>
+        </details>
+
+        <details>
+          <summary>Qual é o erro que mais custa dinheiro em todo esse processo?</summary>
+          <div class="faq-a">
+            <p>Não é um erro de execução, é um erro de ordem. É montar a estrutura paraguaia primeiro e tratar a situação fiscal brasileira depois. Quando a sequência se inverte, três coisas já aconteceram e não podem mais ser desfeitas sem custo: a remessa foi classificada sem que o enquadramento fosse definido, a sociedade foi constituída com estatuto que não dispõe sobre destinação do resultado, e a residência fiscal brasileira seguiu ativa durante todo o período, alcançando a renda paraguaia sem tratado que a alivie. As três têm solução simples quando tratadas antes, e nenhuma delas tem solução barata quando tratada depois.</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="fontes">
+    <div class="wrap band-in">
+      <div class="sec-head">
+        <div class="sec-num">IX</div>
+        <h2>Fontes oficiais</h2>
+        <p class="sec-sub">Toda afirmação deste sítio remete a norma ou a dado publicado por órgão oficial. Estes são os endereços para conferir diretamente na fonte.</p>
+      </div>
+
+      <div class="srcs">
+        <div class="src">
+          <a href="https://www.migraciones.gov.py/" target="_blank" rel="noopener">Dirección General de Migraciones</a>
+          <span>Residências, requisitos, resoluções e estatísticas migratórias do Paraguai.</span>
+        </div>
+        <div class="src">
+          <a href="https://www.dnit.gov.py/" target="_blank" rel="noopener">Dirección Nacional de Ingresos Tributarios</a>
+          <span>Registro Único de Contribuyentes, regimes tributários e Certificado de Residencia Fiscal.</span>
+        </div>
+        <div class="src">
+          <a href="https://www.pj.gov.py/" target="_blank" rel="noopener">Corte Suprema de Justicia del Paraguay</a>
+          <span>Acordadas, regulamento do registro e consulta pública à matrícula de escribanos.</span>
+        </div>
+        <div class="src">
+          <a href="https://www.bcp.gov.py/" target="_blank" rel="noopener">Banco Central del Paraguay</a>
+          <span>Regulação do sistema financeiro, intervenções e Fondo de Garantía de Depósitos.</span>
+        </div>
+        <div class="src">
+          <a href="https://www.planalto.gov.br/ccivil_03/" target="_blank" rel="noopener">Presidência da República, legislação brasileira</a>
+          <span>Leis e decretos citados, inclusive o Decreto 6.306/2007 e a Lei 14.754/2023.</span>
+        </div>
+        <div class="src">
+          <a href="https://www.gov.br/receitafederal/pt-br" target="_blank" rel="noopener">Receita Federal do Brasil</a>
+          <span>Instruções normativas, saída definitiva do País e obrigações declaratórias.</span>
+        </div>
+        <div class="src">
+          <a href="https://www.bcb.gov.br/" target="_blank" rel="noopener">Banco Central do Brasil</a>
+          <span>Câmbio, cotações de fechamento e declaração de capitais brasileiros no exterior.</span>
+        </div>
+        <div class="src">
+          <a href="https://portal.stf.jus.br/" target="_blank" rel="noopener">Supremo Tribunal Federal</a>
+          <span>Teses de repercussão geral, entre elas o Tema 1174.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contato">
+    <div class="wrap contact-in">
+      <div class="sec-head">
+        <div class="sec-num">X</div>
+        <h2>Cada caso tem um calendário e uma estrutura própria</h2>
+        <p class="sec-sub">A conversa inicial serve para identificar a ordem correta das etapas no seu caso e os pontos que precisam ser decididos antes de qualquer protocolo. Traga o seu cenário concreto, porque é dele que sai a resposta.</p>
+      </div>
+
+      <p class="phone">(44) 99875-3258</p>
+      <p class="phone-l">WhatsApp</p>
+
+      <div class="cta-row">
+        <a class="btn btn-solid" href="https://wa.me/5544998753258" target="_blank" rel="noopener">Abrir conversa no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div class="foot-top">
+      <a class="mark" href="#top" aria-label="Rota Paraguai, início">
+        <div class="mark-rule" aria-hidden="true"></div>
+        <div class="mark-text">
+          <div class="mark-a">ROTA</div>
+          <div class="mark-b">PARAGUAI</div>
+        </div>
+      </a>
+      <div class="disclaimer">
+        <p>Conteúdo de caráter informativo. As normas citadas estão identificadas para conferência direta na fonte oficial, e nenhuma informação aqui reunida substitui a análise do caso concreto, que depende de documentos, calendário e objetivos individuais.</p>
+        <p>Valores de taxas, salário mínimo e prazos de processamento são alterados por resolução e portaria. Confirme cada um deles na data da operação, junto ao órgão competente.</p>
+        <p>Assessoria privada em migração e investimento. Não há vínculo, representação ou convênio com a Dirección General de Migraciones, com a Dirección Nacional de Ingresos Tributarios ou com qualquer outro órgão público paraguaio ou brasileiro.</p>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>Rota Paraguai · Assessoria em migração e investimento no Paraguai</span>
+      <span>Dados migratórios: Dirección General de Migraciones, janeiro a setembro de 2026</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
