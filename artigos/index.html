@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Artigos práticos sobre residência, impostos, empresa, imóveis e documentação no Paraguai, com as normas citadas e as fontes oficiais ao fim de cada texto.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0E0F11">
+<link rel="canonical" href="https://rotaparaguai.github.io/artigos/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rota Paraguai">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Artigos | Rota Paraguai">
+<meta property="og:description" content="Artigos práticos sobre residência, impostos, empresa, imóveis e documentação no Paraguai, com as normas citadas e as fontes oficiais ao fim de cada texto.">
+<meta property="og:url" content="https://rotaparaguai.github.io/artigos/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Artigos | Rota Paraguai">
+<meta name="twitter:description" content="Artigos práticos sobre residência, impostos, empresa, imóveis e documentação no Paraguai, com as normas citadas e as fontes oficiais ao fim de cada texto.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E0F11'/%3E%3Crect x='6' y='6' width='2' height='20' fill='%23C28358'/%3E%3Ctext x='12' y='22' font-family='Georgia,serif' font-size='15' fill='%23E4E6E9'%3ER%3C/text%3E%3C/svg%3E">
+
+<title>Artigos | Rota Paraguai</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Archivo:wght@400;500;600&display=swap">
+
+<style>
+/* Layout: coluna editorial única sobre fundo carvão; filetes de cobre marcam as seções; o lockup do logotipo se repete como marcador tipográfico. */
+:root {
+  --ink: #0E0F11;
+  --panel: #17181A;
+  --card: #1E1F22;
+  --card-2: #212327;
+  --line: #2B2D31;
+  --line-soft: #232528;
+  --text: #E4E6E9;
+  --text-2: #AAADB2;
+  --text-3: #8A8E94;
+  --copper: #C28358;
+  --copper-deep: #9A6540;
+  --copper-wash: #1C1714;
+  --alert: #D08A4E;
+  --display: 'Cormorant Garamond', Garamond, 'Times New Roman', serif;
+  --body: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--text);
+  font-family: var(--body);
+  font-size: 16.5px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  z-index: 60;
+  background: var(--ink);
+}
+
+.wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+.narrow { max-width: 760px; }
+
+/* ---------- barra superior ---------- */
+
+.topbar {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 50;
+  background: rgba(14, 15, 17, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.topbar-in {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: 13px;
+}
+
+.mark {
+  display: flex;
+  align-items: stretch;
+  gap: 13px;
+  flex: 0 0 auto;
+  text-decoration: none;
+}
+
+.mark-rule { width: 2px; background: var(--copper); flex: 0 0 auto; }
+
+.mark-text { display: flex; flex-direction: column; justify-content: center; }
+
+.mark-a {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 21px;
+  line-height: 1;
+  color: var(--text);
+  letter-spacing: 0.22em;
+  text-indent: 0.22em;
+}
+
+.mark-b {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 8.4px;
+  line-height: 1;
+  color: var(--copper);
+  letter-spacing: 0.56em;
+  text-indent: 0.56em;
+  margin-top: 5px;
+}
+
+nav.links {
+  display: flex;
+  gap: 26px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  min-width: 0;
+}
+
+nav.links a {
+  color: var(--text-2);
+  text-decoration: none;
+  font-size: 12.3px;
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+  padding-block: 4px;
+  border-bottom: 1px solid transparent;
+  transition: color .18s, border-color .18s;
+}
+
+nav.links a:hover, nav.links a:focus-visible { color: var(--copper); border-bottom-color: var(--copper-deep); }
+
+@media (max-width: 880px) { nav.links { display: none; } }
+
+/* ---------- abertura ---------- */
+
+.hero { border-bottom: 1px solid var(--line-soft); }
+
+.hero-in { padding-block: clamp(56px, 11vw, 112px); }
+
+.eyebrow {
+  font-size: 11.6px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--copper);
+  margin: 0 0 30px 0;
+}
+
+h1 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(2.45rem, 6.6vw, 4.3rem);
+  line-height: 1.07;
+  letter-spacing: -0.012em;
+  margin: 0 0 30px 0;
+  max-width: 21ch;
+  text-wrap: balance;
+  color: #F2F3F5;
+}
+
+h1 em { font-style: italic; color: var(--copper); }
+
+.lede {
+  font-size: 1.2rem;
+  line-height: 1.68;
+  color: var(--text-2);
+  max-width: 60ch;
+  margin: 0 0 42px 0;
+}
+
+.cta-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--body);
+  font-size: 13.4px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 15px 27px;
+  border-radius: 2px;
+  transition: background .18s, border-color .18s, color .18s;
+}
+
+.btn-solid { background: var(--copper); color: #16100B; font-weight: 600; border: 1px solid var(--copper); }
+.btn-solid:hover, .btn-solid:focus-visible { background: #D1915F; border-color: #D1915F; }
+
+.btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
+.btn-ghost:hover, .btn-ghost:focus-visible { border-color: var(--copper-deep); color: var(--copper); }
+
+/* ---------- faixa de números ---------- */
+
+.stats { background: var(--panel); border-bottom: 1px solid var(--line-soft); }
+
+.stats-in { padding-block: 46px; }
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 34px 40px;
+}
+
+.stat { min-width: 0; }
+
+.stat-n {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(2.1rem, 4.4vw, 2.9rem);
+  line-height: 1;
+  color: var(--copper);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 11px;
+}
+
+.stat-l { font-size: 14.2px; line-height: 1.58; color: var(--text-2); }
+
+.stats-src { margin-top: 32px; font-size: 12.4px; color: var(--text-3); line-height: 1.6; }
+
+/* ---------- seções ---------- */
+
+section.band { border-bottom: 1px solid var(--line-soft); }
+
+.band-in { padding-block: clamp(58px, 9vw, 96px); }
+
+.sec-head { margin-bottom: 44px; }
+
+.sec-num {
+  font-family: var(--display);
+  font-size: 13.5px;
+  letter-spacing: 0.28em;
+  color: var(--copper-deep);
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(1.95rem, 4.3vw, 2.75rem);
+  line-height: 1.14;
+  letter-spacing: -0.008em;
+  margin: 0 0 18px 0;
+  max-width: 29ch;
+  text-wrap: balance;
+  color: #F0F1F3;
+}
+
+.sec-sub { font-size: 1.04rem; color: var(--text-2); max-width: 64ch; margin: 0; }
+
+h3 {
+  font-family: var(--body);
+  font-weight: 600;
+  font-size: 1.015rem;
+  letter-spacing: 0.005em;
+  line-height: 1.45;
+  margin: 0 0 12px 0;
+  color: #EEEFF1;
+}
+
+p { margin: 0 0 17px 0; max-width: 68ch; }
+p:last-child { margin-bottom: 0; }
+
+a.inline { color: var(--copper); text-decoration: none; border-bottom: 1px solid var(--copper-deep); }
+a.inline:hover, a.inline:focus-visible { color: #D5986B; }
+
+.cite {
+  display: block;
+  margin-top: 13px;
+  font-size: 12.8px;
+  line-height: 1.55;
+  color: var(--text-3);
+  font-style: italic;
+}
+
+/* ---------- cartões de erro ---------- */
+
+.errors { display: grid; gap: 1px; background: var(--line-soft); border: 1px solid var(--line-soft); }
+
+.err { background: var(--card); padding: 30px clamp(20px, 3.4vw, 34px); min-width: 0; }
+
+.err-tag {
+  font-size: 11.3px;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: var(--alert);
+  margin-bottom: 14px;
+}
+
+.err-claim {
+  font-family: var(--display);
+  font-size: 1.42rem;
+  line-height: 1.3;
+  color: #EFF0F2;
+  margin: 0 0 16px 0;
+  max-width: 44ch;
+}
+
+.err-body { font-size: 15.4px; color: var(--text-2); }
+.err-body p { margin-bottom: 13px; max-width: 70ch; }
+.err-body strong { color: var(--text); font-weight: 600; }
+
+/* ---------- percurso numerado ---------- */
+
+.steps { display: grid; gap: 0; }
+
+.step {
+  display: grid;
+  grid-template-columns: 62px 1fr;
+  gap: 0 26px;
+  padding-block: 28px;
+  border-top: 1px solid var(--line-soft);
+  min-width: 0;
+}
+
+.step:last-child { border-bottom: 1px solid var(--line-soft); }
+
+.step-n {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 2.05rem;
+  line-height: 1;
+  color: var(--copper-deep);
+  font-variant-numeric: tabular-nums;
+  padding-top: 2px;
+}
+
+.step-b { min-width: 0; }
+.step-b p { font-size: 15.5px; color: var(--text-2); margin-bottom: 0; }
+
+@media (max-width: 560px) {
+  .step { grid-template-columns: 1fr; gap: 10px; }
+  .step-n { font-size: 1.6rem; }
+}
+
+/* ---------- tabelas ---------- */
+
+.tbl-scroll { overflow-x: auto; border: 1px solid var(--line-soft); margin-bottom: 20px; }
+
+table { width: 100%; border-collapse: collapse; font-size: 14.6px; min-width: 580px; }
+
+caption { text-align: left; padding: 18px clamp(16px, 2.6vw, 24px); color: var(--text-3); font-size: 12.8px; border-bottom: 1px solid var(--line-soft); background: var(--panel); }
+
+th, td { text-align: left; padding: 15px clamp(14px, 2.4vw, 22px); border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+
+thead th {
+  background: var(--panel);
+  color: var(--text-3);
+  font-weight: 600;
+  font-size: 11.7px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+tbody tr:last-child td { border-bottom: none; }
+tbody td:first-child { color: var(--text); }
+td.num { font-variant-numeric: tabular-nums; color: var(--copper); }
+
+/* ---------- blocos de aviso ---------- */
+
+.note {
+  border-left: 2px solid var(--copper);
+  background: var(--copper-wash);
+  padding: 22px clamp(18px, 2.8vw, 28px);
+  margin: 26px 0;
+}
+
+.note-t {
+  font-size: 11.4px;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: var(--copper);
+  margin-bottom: 11px;
+}
+
+.note p { font-size: 15.2px; color: var(--text-2); margin-bottom: 11px; }
+.note p:last-child { margin-bottom: 0; }
+
+/* ---------- grade de dois ---------- */
+
+.duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1px; background: var(--line-soft); border: 1px solid var(--line-soft); }
+
+.duo > div { background: var(--card); padding: 28px clamp(20px, 3vw, 30px); min-width: 0; }
+
+.duo p { font-size: 15.2px; color: var(--text-2); }
+
+ul.plain { list-style: none; padding: 0; margin: 0; }
+
+ul.plain li {
+  position: relative;
+  padding-left: 19px;
+  margin-bottom: 11px;
+  font-size: 15.3px;
+  color: var(--text-2);
+  line-height: 1.65;
+}
+
+ul.plain li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 7px; height: 1px; background: var(--copper-deep); }
+
+ul.plain li:last-child { margin-bottom: 0; }
+
+ul.plain li strong { color: var(--text); font-weight: 600; }
+
+/* ---------- perguntas ---------- */
+
+.faq { border-top: 1px solid var(--line-soft); }
+
+details { border-bottom: 1px solid var(--line-soft); }
+
+summary {
+  cursor: pointer;
+  padding-block: 23px;
+  padding-right: 34px;
+  position: relative;
+  font-family: var(--display);
+  font-size: 1.3rem;
+  line-height: 1.35;
+  color: #EEEFF1;
+  list-style: none;
+}
+
+summary::-webkit-details-marker { display: none; }
+
+summary::after {
+  content: "+";
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--body);
+  font-size: 1.15rem;
+  color: var(--copper);
+  line-height: 1;
+}
+
+details[open] summary::after { content: "\2212"; }
+
+summary:hover, summary:focus-visible { color: var(--copper); }
+
+.faq-a { padding-bottom: 26px; }
+.faq-a p { font-size: 15.4px; color: var(--text-2); }
+
+/* ---------- fontes ---------- */
+
+.srcs { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 26px 36px; }
+
+.src { min-width: 0; }
+.src a { color: var(--text); text-decoration: none; font-size: 15.2px; font-weight: 500; border-bottom: 1px solid var(--line); display: inline-block; margin-bottom: 7px; }
+.src a:hover, .src a:focus-visible { color: var(--copper); border-bottom-color: var(--copper-deep); }
+.src span { display: block; font-size: 13.4px; color: var(--text-3); line-height: 1.55; }
+
+/* ---------- contato ---------- */
+
+.contact { background: var(--panel); }
+
+.contact-in { padding-block: clamp(58px, 9vw, 92px); }
+
+.phone {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(2rem, 5.6vw, 3.1rem);
+  line-height: 1.1;
+  color: var(--copper);
+  font-variant-numeric: tabular-nums;
+  margin: 0 0 10px 0;
+  user-select: all;
+  -webkit-user-select: all;
+}
+
+.phone-l { font-size: 12.6px; letter-spacing: 0.17em; text-transform: uppercase; color: var(--text-3); margin-bottom: 30px; }
+
+/* ---------- rodapé ---------- */
+
+footer { background: var(--ink); border-top: 1px solid var(--line-soft); }
+
+.foot-in { padding-block: 48px; }
+
+.foot-top { display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-start; margin-bottom: 38px; }
+
+.disclaimer { max-width: 62ch; font-size: 13.2px; line-height: 1.68; color: var(--text-3); }
+.disclaimer p { margin-bottom: 12px; max-width: none; }
+.disclaimer p:last-child { margin-bottom: 0; }
+
+.foot-bot { border-top: 1px solid var(--line-soft); padding-top: 24px; font-size: 12.3px; color: var(--text-3); display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+
+:focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+
+<style>
+:root {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+</style>
+
+<style>
+/* artigos */
+.artigo .band-in { max-width: 780px; }
+.artigo h2 { font-size: clamp(1.6rem, 3.4vw, 2.15rem); margin-top: 52px; }
+.artigo h2:first-of-type { margin-top: 0; }
+.artigo .note + h2 { margin-top: 40px; }
+.artigo p { color: var(--text-2); }
+.artigo p strong { color: var(--text); }
+.artigo ul.plain { margin: 6px 0 4px 0; }
+.artigo .srcs { margin-top: 26px; }
+.lista-artigos .duo h3 a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--line); }
+.lista-artigos .duo h3 a:hover, .lista-artigos .duo h3 a:focus-visible { color: var(--copper); border-bottom-color: var(--copper-deep); }
+nav.links a[aria-current="page"] { color: var(--copper); }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="mark" href="../" aria-label="Rota Paraguai, início">
+      <div class="mark-rule" aria-hidden="true"></div>
+      <div class="mark-text">
+        <div class="mark-a">ROTA</div>
+        <div class="mark-b">PARAGUAI</div>
+      </div>
+    </a>
+    <nav class="links" aria-label="Seções">
+      <a href="../#erros">Erros comuns</a>
+      <a href="../#percurso">Percurso</a>
+      <a href="../#residencia">Residência</a>
+      <a href="../#fiscal">Saída fiscal</a>
+      <a href="../#dinheiro">Remessa</a>
+      <a href="../#imovel">Imóvel</a>
+      <a href="../#perguntas">Perguntas</a>
+      <a href="index.html" aria-current="page">Artigos</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <p class="eyebrow">Artigos</p>
+      <h1>Artigos sobre a vida e os negócios <em>no Paraguai</em>.</h1>
+      <p class="lede">Textos práticos sobre residência, impostos, empresa, imóveis, custo de vida e documentação. Cada artigo traz a norma ao lado da afirmação e as fontes oficiais ao fim.</p>
+    </div>
+  </section>
+
+  <section class="band lista-artigos">
+    <div class="wrap band-in">
+      <div class="duo">
+        <div>
+          <p class="eyebrow" style="margin-bottom:14px">Empresa · 11 de dezembro de 2026</p>
+          <h3><a href="abrir-empresa-eas-paraguai.html">Abrir empresa no Paraguai pela EAS: o que a lei exige e o que mudou em novembro</a></h3>
+          <p>Como funciona a Empresa por Acciones Simplificadas, a exigência de cédula paraguaia para o representante legal e a firma electrónica cualificada obrigatória desde 9 de novembro de 2026.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div class="foot-top">
+      <a class="mark" href="../" aria-label="Rota Paraguai, início">
+        <div class="mark-rule" aria-hidden="true"></div>
+        <div class="mark-text">
+          <div class="mark-a">ROTA</div>
+          <div class="mark-b">PARAGUAI</div>
+        </div>
+      </a>
+      <div class="disclaimer">
+        <p>Conteúdo de caráter informativo. As normas citadas estão identificadas para conferência direta na fonte oficial, e nenhuma informação aqui reunida substitui a análise do caso concreto, que depende de documentos, calendário e objetivos individuais.</p>
+        <p>Valores de taxas, salário mínimo e prazos de processamento são alterados por resolução e portaria. Confirme cada um deles na data da operação, junto ao órgão competente.</p>
+        <p>Assessoria privada em migração e investimento. Não há vínculo, representação ou convênio com a Dirección General de Migraciones, com a Dirección Nacional de Ingresos Tributarios ou com qualquer outro órgão público paraguaio ou brasileiro.</p>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>Rota Paraguai · Assessoria em migração e investimento no Paraguai</span>
+      <span>Dados migratórios: Dirección General de Migraciones, janeiro a setembro de 2026</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
